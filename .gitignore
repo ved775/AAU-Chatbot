@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Flask
+instance/
+.webassets-cache
+
+# ChromaDB
+chroma_db/
+*.db
+
+# GPT4All models
+*.gguf
+*.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache files
+embeddings.pkl
+chatbot_data.pkl
+knowledge_base.pkl
+*.pkl
+
+# Large model files
+fine_tuned_model/model.safetensors
+checkpoints/
+
+# Python cache
+__pycache__/

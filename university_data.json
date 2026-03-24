@@ -1,0 +1,1234 @@
+{
+  "university": {
+    "name": "Anand Agricultural University",
+    "short_name": "AAU",
+    "location": "Anand, Gujarat, India",
+    "established": "2004",
+    "description": "State agricultural university in Gujarat, India offering education, research and extension in agriculture and allied fields.",
+    "website": "https://aau.in",
+    "contact": {
+      "office_phone": "+91-2692-261310",
+      "registrar_email": "registrar@aau.in",
+      "address": "Registrar, University Bhavan, Anand Agricultural University, Anand - 388110, Gujarat, India",
+      "contact_page_url": "https://aau.in/contact-us"
+    },
+    "current_administration": {
+      "vice_chancellor": {
+        "name": "Dr. K. B. Kathiria",
+        "designation": "Vice Chancellor"
+      },
+      "director_research_dean_pg": {
+        "name": "Dr. M. K. Jhala",
+        "designation": "Director of Research & Dean, Post-Graduate Studies"
+      },
+      "registrar": {
+        "name": "Dr. Gautam R. Patel",
+        "designation": "Registrar"
+      }
+    },
+    "vision": "Agriculturally prosperous Gujarat and India through science- and technology-led growth in agriculture.",
+    "mission": "To provide farmer-centric growth in agriculture and allied sectors by integrating quality teaching, need-based research and effective extension education for sustainable productivity, profitability and natural resource management.",
+    "mandates": [
+      "Impart education to students in agriculture and allied sciences at undergraduate, postgraduate and doctoral levels.",
+      "Conduct basic, strategic and applied research to enhance productivity, sustainability and income in agriculture and rural areas.",
+      "Undertake extension education and technology transfer activities for farmers, agripreneurs and other stakeholders.",
+      "Produce and supply quality seed, planting material and other inputs developed through university research.",
+      "Collaborate with national and international organizations for advancement of agricultural education, research and extension in the university’s jurisdiction."
+    ]
+  },
+  "colleges": [
+    {
+      "id": "baca",
+      "name": "B. A. College of Agriculture",
+      "short_name": "BACA",
+      "type": "College",
+      "domain": "Agriculture",
+      "location": "Anand",
+      "established": "1941",
+      "description": "B. A. College of Agriculture, Anand is the oldest agricultural college under AAU, offering undergraduate, postgraduate and research programmes in agriculture.",
+      "current_principal": {
+        "name": "Dr. N. I. Shah",
+        "designation": "Dean and Principal",
+        "contact": {
+          "phone_office": "02692-261076",
+          "mobile": "9998009968",
+          "email": "principalbaca@aau.in"
+        },
+        "note": "Name and role based on BACA college information available on AAU site."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": [
+          {
+            "name": "Dr. N. I. Shah",
+            "designation": "Dean and Principal",
+            "department": "Administration",
+            "roles": [
+              "Dean",
+              "Principal"
+            ],
+            "contact": {
+              "email": "principalbaca@aau.in"
+            }
+          },
+          {
+            "name": "Dr. Sunil R. Patel",
+            "designation": "Dean, Faculty of Agriculture / Officer on Special Duty",
+            "department": "Administration",
+            "roles": [
+              "Dean Agriculture Faculty"
+            ],
+            "contact": {},
+            "note": "Dean Agriculture Faculty as per AAU 'Faculty' information."
+          }
+        ]
+      },
+      "departments": [
+        "Agronomy",
+        "Horticulture",
+        "Plant Pathology",
+        "Entomology",
+        "Soil Science & Agricultural Chemistry",
+        "Genetics and Plant Breeding",
+        "Agricultural Economics",
+        "Agricultural Extension",
+        "Agricultural Statistics",
+        "Seed Science and Technology",
+        "Biotechnology and Biochemistry",
+        "Microbiology",
+        "Agricultural Meteorology"
+      ],
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.Sc. (Hons.) Agriculture",
+            "duration_years": 4,
+            "affiliation": "ICAR recommended curriculum",
+            "syllabus_overview": "Covers fundamental and applied courses in agronomy, soil science, genetics and plant breeding, entomology, plant pathology, agricultural economics, extension education, statistics, agricultural engineering basics, horticulture and allied subjects. Includes experiential learning and RAWE in later semesters."
+          }
+        ],
+        "postgraduate": [
+          {
+            "name": "M.Sc. (Agriculture)",
+            "specializations": [
+              "Agronomy",
+              "Soil Science",
+              "Genetics & Plant Breeding",
+              "Entomology",
+              "Plant Pathology",
+              "Agricultural Economics",
+              "Extension Education",
+              "Seed Science & Technology",
+              "Biochemistry",
+              "Microbiology",
+              "Agricultural Statistics",
+              "Nematology",
+              "Molecular Biology & Biotechnology",
+              "Plant Physiology",
+              "Agricultural Meteorology"
+            ],
+            "duration_years": 2
+          }
+        ],
+        "doctoral": [
+          {
+            "name": "Ph.D. (Agriculture)",
+            "specializations_overview": "Offered in major agricultural disciplines like Agronomy, Soil Science, Genetics & Plant Breeding, Plant Pathology, Entomology, Agricultural Economics, Extension Education and others."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cait",
+      "name": "College of Agricultural Information Technology",
+      "short_name": "CAIT",
+      "type": "College",
+      "domain": "Agricultural Information Technology",
+      "location": "Anand",
+      "established": "2010",
+      "description": "College of Agricultural Information Technology focuses on integrating modern information technology solutions with agriculture through undergraduate, postgraduate and doctoral programmes.",
+      "current_principal": {
+        "name": "Dr. Y. R. Ghodasara",
+        "designation": "Dean and Principal, CAIT; University Librarian",
+        "since": "2018",
+        "contact": {
+          "phone_office": "(02692) 261571",
+          "email": "librarian@aau.in"
+        },
+        "note": "Based on Board of Studies and CAIT information where he is shown as Dean of the Faculty of Agricultural Information Technology."
+      },
+      "departments": [
+        "Agricultural Informatics",
+        "Computer Science",
+        "Information Technology",
+        "Data Analytics",
+        "Basic Agricultural Sciences"
+      ],
+      "faculty": {
+        "partial_list": false,
+        "members": [
+          {
+            "name": "Dr. Y. R. Ghodasara",
+            "designation": "Dean and Principal; Professor",
+            "department": "Computer Science / Administration",
+            "roles": [
+              "Dean",
+              "Principal",
+              "University Librarian"
+            ],
+            "specialization": "Agricultural Information Technology",
+            "contact": {
+              "email": "librarian@aau.in",
+              "phone": "(02692) 261571"
+            }
+          },
+          {
+            "name": "Dr. R. S. Parmar",
+            "designation": "Professor",
+            "department": "Information Technology",
+            "roles": [
+              "Director of IT, AAU"
+            ],
+            "specialization": "Information Technology in Agriculture",
+            "contact": {
+              "email": "rsparmar@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. D. K. Parmar",
+            "designation": "Associate Professor",
+            "department": "Information Technology",
+            "roles": [
+              "Academic In-charge"
+            ],
+            "specialization": "Database Systems",
+            "contact": {
+              "email": "dkparmar@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. G. J. Kamani",
+            "designation": "Professor",
+            "department": "Computer Science",
+            "roles": [
+              "Head of Department, Computer Science"
+            ],
+            "specialization": "Computer Science and Programming",
+            "contact": {
+              "email": "gjkamani@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. J. V. Suthar",
+            "designation": "Associate Professor",
+            "department": "Agricultural Informatics",
+            "roles": [],
+            "specialization": "Agricultural Informatics and GIS",
+            "contact": {
+              "email": "jvsuthar@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. X. U. Shukla",
+            "designation": "Assistant Professor",
+            "department": "Data Analytics",
+            "roles": [],
+            "specialization": "Data Science and Analytics",
+            "contact": {
+              "email": "xus@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. M. P. Raj",
+            "designation": "Associate Professor",
+            "department": "Agricultural Information Technology",
+            "roles": [],
+            "specialization": "Agricultural Informatics",
+            "contact": {
+              "email": "mpraj@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. Nilesh Vegad",
+            "designation": "Professor",
+            "department": "Agricultural Information Technology",
+            "roles": [
+              "SRC Chairman"
+            ],
+            "specialization": "Research Coordination / Agricultural IT",
+            "contact": {
+              "email": "nvegad@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. R. I. Chudhary",
+            "designation": "Associate Professor",
+            "department": "Agricultural Information Technology",
+            "roles": [],
+            "specialization": "",
+            "contact": {
+              "email": "richudhary@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. G. B. Chudhary",
+            "designation": "Associate Professor",
+            "department": "Agricultural Information Technology",
+            "roles": [],
+            "specialization": "",
+            "contact": {
+              "email": "gbchudhary@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Er. V. I. Mehra",
+            "designation": "Assistant Professor",
+            "department": "Agricultural Information Technology",
+            "roles": [],
+            "specialization": "Engineering",
+            "contact": {
+              "email": "vimehra@aau.in",
+              "phone": ""
+            }
+          },
+          {
+            "name": "Dr. Nisha Patel",
+            "designation": "Assistant Professor",
+            "department": "Agricultural Information Technology",
+            "roles": [],
+            "specialization": "",
+            "contact": {
+              "email": "nishapatel@aau.in",
+              "phone": ""
+            }
+          }
+        ]
+      },
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.Tech in Agricultural Information Technology",
+            "duration_years": 4,
+            "syllabus": {
+              "note": "Detailed subjects for first four semesters based on user-provided CAIT data (aligned with AAU B.Tech AIT structure). Later semesters should be filled from official syllabus PDFs.",
+              "semesters": [
+                {
+                  "semester": 1,
+                  "subjects": [
+                    "Introduction to Agricultural Informatics",
+                    "Computer Fundamentals",
+                    "Web Technologies",
+                    "Mathematics",
+                    "Communication Skills"
+                  ]
+                },
+                {
+                  "semester": 2,
+                  "subjects": [
+                    "Data Structures",
+                    "Database Management Systems",
+                    "Agricultural Economics",
+                    "Programming in C",
+                    "Environmental Science"
+                  ]
+                },
+                {
+                  "semester": 3,
+                  "subjects": [
+                    "Object Oriented Programming",
+                    "Operating Systems",
+                    "Agronomy",
+                    "Software Engineering",
+                    "Digital Electronics"
+                  ]
+                },
+                {
+                  "semester": 4,
+                  "subjects": [
+                    "Computer Networks",
+                    "Agricultural Statistics",
+                    "Web Development",
+                    "Soil Science",
+                    "Mobile Application Development"
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "postgraduate": [
+          {
+            "name": "M.Tech in Agricultural Information Technology",
+            "duration_years": 2,
+            "syllabus_overview": "Advanced courses in database systems, decision support systems, geospatial technologies, data analytics, IoT in agriculture, ICT for extension, machine learning applications and project/research work."
+          }
+        ],
+        "doctoral": [
+          {
+            "name": "Ph.D. in Agricultural Information Technology",
+            "duration_years_min": 3,
+            "duration_years_max": 5,
+            "syllabus_overview": "Coursework in advanced agricultural informatics, research methodology, statistical methods and specialized topics followed by thesis research."
+          }
+        ]
+      }
+    },
+    {
+      "id": "caet",
+      "name": "College of Agricultural Engineering and Technology",
+      "short_name": "CAET",
+      "type": "College",
+      "domain": "Agricultural Engineering",
+      "location": "Godhra",
+      "established": "2004",
+      "description": "College of Agricultural Engineering and Technology, Godhra specializes in agricultural engineering disciplines such as farm machinery, soil and water engineering and processing and food engineering.",
+      "current_principal": {
+        "name": "Dr. R. Subbaiah",
+        "designation": "Principal and Dean",
+        "note": "Based on Board of Studies and public profiles showing him as Principal and Dean, CAET Godhra."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": [
+          {
+            "name": "Dr. R. Subbaiah",
+            "designation": "Principal and Dean",
+            "department": "Administration",
+            "roles": [
+              "Principal",
+              "Dean"
+            ],
+            "contact": {}
+          },
+          {
+            "name": "Dr. Pankaj V. Gupta",
+            "designation": "Professor and Head",
+            "department": "Farm Machinery and Power Engineering",
+            "roles": [
+              "Head of Department"
+            ],
+            "contact": {}
+          }
+        ]
+      },
+      "departments": [
+        "Farm Machinery and Power Engineering",
+        "Soil and Water Engineering",
+        "Processing and Food Engineering",
+        "Renewable Energy Engineering",
+        "Basic Sciences and Humanities"
+      ],
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.Tech in Agricultural Engineering",
+            "duration_years": 4,
+            "syllabus_overview": "Includes engineering mathematics, physics, basic engineering, soil and water conservation engineering, irrigation and drainage, farm machinery and power, processing and food engineering, renewable energy, workshop practice and rural/industrial training."
+          }
+        ],
+        "postgraduate": [
+          {
+            "name": "M.Tech in Processing and Food Engineering",
+            "duration_years": 2,
+            "syllabus_overview": "Advanced processing and food engineering courses, design of food process equipment, post-harvest engineering, quality control and research."
+          }
+        ],
+        "doctoral": [
+          {
+            "name": "Ph.D. in Agricultural Engineering",
+            "syllabus_overview": "Doctoral-level research focused on one of the major specializations such as soil and water conservation, farm machinery or processing and food engineering."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cfpt",
+      "name": "College of Food Processing Technology and Bio-Energy",
+      "short_name": "CFPT",
+      "type": "College",
+      "domain": "Food Technology & Bio-Energy",
+      "location": "Anand",
+      "established": "2008",
+      "description": "College of Food Processing Technology and Bio-Energy focuses on food processing, food safety, quality assurance and bio-energy applications in agriculture.",
+      "current_principal": {
+        "name": "Dr. Samit Dutta",
+        "designation": "Principal and Dean (I/c)",
+        "note": "Name and designation based on AAU faculties & staff listing for CFPT."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": [
+          {
+            "name": "Dr. Samit Dutta",
+            "designation": "Principal and Dean (I/c)",
+            "department": "Administration / Food Technology",
+            "roles": [
+              "Principal",
+              "Dean (In-charge)"
+            ],
+            "contact": {}
+          }
+        ]
+      },
+      "departments": [
+        "Food Technology",
+        "Food Safety and Quality Assurance",
+        "Bio-Energy",
+        "Basic Sciences"
+      ],
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.Tech in Food Technology",
+            "duration_years": 4,
+            "syllabus_overview": "Fundamentals of food science, food microbiology, food chemistry, food process engineering, dairy and cereal technology, fruits and vegetable processing, meat and poultry processing, food safety and quality management and bio-energy basics."
+          }
+        ],
+        "postgraduate": [
+          {
+            "name": "M.Tech in Food Processing Technology",
+            "duration_years": 2,
+            "syllabus_overview": "Advanced food engineering, novel processing technologies, food packaging, food quality and safety, research methodology and thesis work."
+          }
+        ],
+        "doctoral": [
+          {
+            "name": "Ph.D. in Food Technology / Food Processing",
+            "syllabus_overview": "Research-intensive programme in specialized areas of food technology and bio-energy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "coh",
+      "name": "College of Horticulture",
+      "short_name": "COH",
+      "type": "College",
+      "domain": "Horticulture",
+      "location": "Anand",
+      "established": "2012",
+      "description": "College of Horticulture offers education and research in fruit science, vegetable science, floriculture and landscape architecture.",
+      "current_principal": {
+        "name": "Dr. N. I. Shah",
+        "designation": "Principal and Dean",
+        "note": "In some AAU records, Dr. N. I. Shah is associated with horticulture as a Fruit Science specialist; roles may change over time. Verify at time of use."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": [
+          {
+            "name": "Dr. N. I. Shah",
+            "designation": "Principal and Dean",
+            "department": "Horticulture",
+            "roles": [
+              "Principal",
+              "Dean"
+            ],
+            "specialization": "Horticulture / Fruit Science",
+            "contact": {
+              "email": "principalcoh@aau.in"
+            }
+          }
+        ]
+      },
+      "departments": [
+        "Fruit Science",
+        "Vegetable Science",
+        "Floriculture and Landscape Architecture",
+        "Plant Protection in Horticulture"
+      ],
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.Sc. (Hons.) Horticulture",
+            "duration_years": 4,
+            "syllabus_overview": "Courses in fundamentals of horticulture, fruit crops, vegetable crops, ornamental plants, nursery management, protected cultivation, post-harvest technology and landscaping."
+          }
+        ],
+        "postgraduate": [
+          {
+            "name": "M.Sc. (Horticulture)",
+            "specializations": [
+              "Fruit Science",
+              "Vegetable Science",
+              "Floriculture and Landscape Architecture"
+            ]
+          }
+        ],
+        "doctoral": [
+          {
+            "name": "Ph.D. in Horticulture",
+            "syllabus_overview": "Doctoral research in horticultural sciences."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cvsah",
+      "name": "College of Veterinary Science & Animal Husbandry",
+      "short_name": "CVSAH",
+      "type": "College",
+      "domain": "Veterinary Science & Animal Husbandry",
+      "location": "Anand",
+      "description": "College of Veterinary Science & Animal Husbandry offers veterinary and animal science education, clinical services and research.",
+      "current_principal": {
+        "name": "",
+        "designation": "",
+        "note": "Principal name not clearly available from public AAU pages. Fill from official source if needed."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": []
+      },
+      "departments": [
+        "Veterinary Anatomy",
+        "Veterinary Physiology and Biochemistry",
+        "Veterinary Microbiology",
+        "Veterinary Pathology",
+        "Veterinary Pharmacology and Toxicology",
+        "Veterinary Public Health",
+        "Animal Nutrition",
+        "Animal Genetics and Breeding",
+        "Livestock Production and Management",
+        "Veterinary Surgery and Radiology",
+        "Veterinary Medicine",
+        "Veterinary Gynaecology and Obstetrics",
+        "Animal Reproduction",
+        "Extension Education"
+      ],
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.V.Sc. & A.H.",
+            "duration_years": 5.5,
+            "syllabus_overview": "Follows VCI pattern with pre-clinical, para-clinical and clinical courses along with internship."
+          }
+        ],
+        "postgraduate": [],
+        "doctoral": []
+      }
+    },
+    {
+      "id": "dairy",
+      "name": "Sheth M. C. College of Dairy Science",
+      "short_name": "Dairy Science",
+      "type": "College",
+      "domain": "Dairy Science",
+      "location": "Anand",
+      "description": "Sheth M. C. College of Dairy Science is a constituent dairy science college under AAU, focusing on dairy technology and allied disciplines.",
+      "current_principal": {
+        "name": "",
+        "designation": "",
+        "note": "Principal name not clearly retrieved. To be updated from official AAU dairy college page."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": []
+      },
+      "departments": [
+        "Dairy Technology",
+        "Dairy Engineering",
+        "Dairy Chemistry",
+        "Dairy Microbiology",
+        "Dairy Business Management"
+      ],
+      "programs": {
+        "undergraduate": [
+          {
+            "name": "B.Tech in Dairy Technology",
+            "duration_years": 4,
+            "syllabus_overview": "Includes basics of dairy technology, dairy engineering, chemistry and microbiology, dairy product technology, quality control and dairy plant management."
+          }
+        ],
+        "postgraduate": [],
+        "doctoral": []
+      }
+    },
+    {
+      "id": "iabm",
+      "name": "International Agri-Business Management Institute",
+      "short_name": "IABM",
+      "type": "Institute",
+      "domain": "Agri-Business Management",
+      "location": "Anand",
+      "established": "2006",
+      "description": "International Agri-Business Management Institute offers MBA and research programmes in agribusiness management and rural development.",
+      "current_principal": {
+        "name": "Dr. R. S. Pundir",
+        "designation": "Principal and Dean",
+        "since": "2018",
+        "note": "Name based on earlier user-provided data; verify with latest AAU IABM page."
+      },
+      "faculty": {
+        "partial_list": true,
+        "members": []
+      },
+      "departments": [
+        "Agri-Business Management",
+        "Rural Management",
+        "Marketing",
+        "Finance and Banking",
+        "Human Resource Management"
+      ],
+      "programs": {
+        "postgraduate": [
+          {
+            "name": "MBA (Agri-Business Management)",
+            "duration_years": 2,
+            "syllabus_overview": "Core management subjects with focus on agribusiness: agri-marketing, supply chain, rural banking and finance, commodity markets, policy, entrepreneurship and project work."
+          }
+        ],
+        "doctoral": [
+          {
+            "name": "Ph.D. in Agribusiness Management",
+            "syllabus_overview": "Advanced research in agribusiness strategy, markets, policy and rural development."
+          }
+        ]
+      }
+    }
+  ],
+  "polytechnics": [
+    {
+      "name": "Sheth M.C. Polytechnic in Agriculture, Anand",
+      "short_name": "Poly-Agri Anand",
+      "type": "Diploma",
+      "domain": "Agriculture",
+      "location": "Anand",
+      "programs": [
+        "Diploma in Agriculture"
+      ]
+    },
+    {
+      "name": "Sheth D.M. Polytechnic in Horticulture, Vadodara",
+      "short_name": "Poly-Horti Vadodara",
+      "type": "Diploma",
+      "domain": "Horticulture",
+      "location": "Vadodara",
+      "programs": [
+        "Diploma in Horticulture"
+      ]
+    },
+    {
+      "name": "Polytechnic in Agricultural Engineering, Dahod",
+      "short_name": "Poly-Engg Dahod",
+      "type": "Diploma",
+      "domain": "Agricultural Engineering",
+      "location": "Dahod",
+      "programs": [
+        "Diploma in Agricultural Engineering"
+      ]
+    },
+    {
+      "name": "Polytechnic in Food Science & Home Economics, Anand",
+      "short_name": "Poly-Food Anand",
+      "type": "Diploma",
+      "domain": "Food Technology & Nutrition",
+      "location": "Anand",
+      "programs": [
+        "Diploma in Food Technology & Nutrition"
+      ]
+    }
+  ],
+  "research_and_extension_centers": [
+    "Bidi Tobacco Research Station, Anand",
+    "Main Forage Research Station, Anand",
+    "Main Vegetable Research Station, Anand",
+    "Medicinal and Aromatic Plants Research Station, Anand",
+    "Regional Research Station, Anand",
+    "Micronutrient Research Centre, Anand",
+    "Centre of Excellence in Agricultural Biotechnology, Anand",
+    "Bio-control Research Laboratory, Anand",
+    "AINP on Pesticide Residue (ICAR Unit), Anand",
+    "Main Rice Research Station, Nawagam",
+    "Main Maize Research Station, Godhra",
+    "Agricultural Research Station, Derol",
+    "Agricultural Research Station for Irrigated Crops, Thasra",
+    "Pulse Research Station, Vadodara",
+    "Paddy Research Station, Dabhoi",
+    "Tribal Research cum Training Centre, Devgadhbaria"
+  ],
+  "facilities": [
+    {
+      "name": "Arya Boys Hostel",
+      "type": "Hostel",
+      "location": "Anand",
+      "rector": "",
+      "capacity": "",
+      "contact": {
+        "phone": "",
+        "email": ""
+      }
+    }
+  ],
+  "programs_offered_summary": {
+    "undergraduate": [
+      "B.Sc. (Hons.) Agriculture",
+      "B.Sc. (Hons.) Horticulture",
+      "B.Tech Agricultural Engineering",
+      "B.Tech Agricultural Information Technology",
+      "B.Tech Food Technology",
+      "B.Tech Dairy Technology",
+      "B.V.Sc. & A.H."
+    ],
+    "postgraduate": [
+      "M.Sc. Agriculture (various specializations)",
+      "M.Sc. Horticulture",
+      "M.Tech Agricultural Engineering",
+      "M.Tech Agricultural Information Technology",
+      "M.Tech Food Processing Technology",
+      "MBA Agri-Business Management"
+    ],
+    "doctoral": [
+      "Ph.D. in Agriculture",
+      "Ph.D. in Horticulture",
+      "Ph.D. in Agricultural Engineering",
+      "Ph.D. in Agricultural Information Technology",
+      "Ph.D. in Food Technology",
+      "Ph.D. in Animal/Veterinary Sciences",
+      "Ph.D. in Agribusiness Management"
+    ],
+    "diploma": [
+      "Diploma in Agriculture",
+      "Diploma in Horticulture",
+      "Diploma in Agricultural Engineering",
+      "Diploma in Food Technology & Nutrition"
+    ]
+  },
+  "general_qa": [
+    {
+      "question": "Is Kamdenu University part of AAU?",
+      "answer": "Kamdhenu University is a separate state agricultural/veterinary university in Gujarat and is not listed as a constituent college of Anand Agricultural University. AAU and Kamdhenu University are distinct institutions."
+    },
+    {
+      "question": "How many constituent colleges are there in AAU?",
+      "answer": "AAU has several constituent colleges and institutes on its main campus at Anand and off-campuses, including B. A. College of Agriculture, College of Agricultural Information Technology, College of Agricultural Engineering and Technology (Godhra), College of Food Processing Technology & Bio-Energy, College of Horticulture, College of Veterinary Science & Animal Husbandry, Sheth M. C. College of Dairy Science and the International Agri-Business Management Institute, along with multiple polytechnics."
+    },
+    {
+      "question": "Which college of AAU is located in Godhra?",
+      "answer": "College of Agricultural Engineering and Technology (CAET) is located in Godhra and offers B.Tech in Agricultural Engineering and related programmes."
+    },
+    {
+      "question": "What does CAIT offer?",
+      "answer": "The College of Agricultural Information Technology (CAIT), Anand offers B.Tech in Agricultural Information Technology, M.Tech and Ph.D. programmes combining agriculture with information technology and data science."
+    },
+    {
+      "question": "What is EEI?",
+      "answer": "EEI stands for Extension Education Institute. It provides training programmes for farmers, extension workers and stakeholders in agriculture under AAU."
+    }
+  ],
+  "kvks": [
+    {
+      "name": "Krishi Vigyan Kendra, Devataj (Sojitra)",
+      "location": "Devataj, Sojitra, District Anand, Gujarat, India",
+      "host": "Anand Agricultural University",
+      "year_established": 1985,
+      "contact": {
+        "office_phone": "",
+        "email": ""
+      }
+    },
+    {
+      "name": "Krishi Vigyan Kendra, Arnej",
+      "location": "Arnej, Taluka Dholka, District Ahmedabad, Gujarat, India",
+      "host": "Anand Agricultural University",
+      "year_established": "",
+      "contact": {
+        "office_phone": "",
+        "email": ""
+      }
+    },
+    {
+      "name": "Krishi Vigyan Kendra, Dahod",
+      "location": "Muvaliya Farm, Dahod, Gujarat, India",
+      "host": "Anand Agricultural University",
+      "year_established": "",
+      "contact": {
+        "office_phone": "",
+        "email": ""
+      }
+    }
+  ],
+  "research_stations": [
+    {
+      "name": "Regional Research Station, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Bidi Tobacco Research Station, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Main Forage Research Station, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Reproductive Biology Research Unit, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Main Vegetable Research Station, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Medicinal and Aromatic Plants Research Station, Boriavi",
+      "location": "Boriavi, Anand, Gujarat, India"
+    },
+    {
+      "name": "Bio-control Research Project / Laboratory, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Weed Control Research Project, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Micronutrient Research Project / Centre, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Animal Nutrition Research Station, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Centre of Excellence in Agricultural Biotechnology, Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "AINP on Pesticide Residues (ICAR Unit-9), Anand",
+      "location": "Anand, Gujarat, India"
+    },
+    {
+      "name": "Main Rice Research Station, Nawagam",
+      "location": "Nawagam, Gujarat, India"
+    },
+    {
+      "name": "Main Maize Research Station, Godhra",
+      "location": "Godhra, Gujarat, India"
+    },
+    {
+      "name": "Regional Research Station, Arnej",
+      "location": "Arnej, Dholka, Ahmedabad, Gujarat, India"
+    },
+    {
+      "name": "Agricultural Research Station, Dahod",
+      "location": "Muvaliya Farm, Dahod, Gujarat, India"
+    },
+    {
+      "name": "Regional Cotton Research Station, Viramgam",
+      "location": "Viramgam, Gujarat, India"
+    },
+    {
+      "name": "Agricultural Research Station, Derol",
+      "location": "Derol, Gujarat, India"
+    },
+    {
+      "name": "Agricultural Research Station, Dhandhuka",
+      "location": "Dhandhuka, Gujarat, India"
+    },
+    {
+      "name": "Agricultural Research Station for Irrigated Crops, Thasra",
+      "location": "Thasra, Gujarat, India"
+    },
+    {
+      "name": "Pulse Research Station, Vadodara",
+      "location": "Vadodara, Gujarat, India"
+    },
+    {
+      "name": "Paddy Research Station, Dabhoi",
+      "location": "Dabhoi, Gujarat, India"
+    },
+    {
+      "name": "Castor and Seed Spices Research Station, Sanand",
+      "location": "Sanand, Gujarat, India"
+    },
+    {
+      "name": "Narmada Irrigation Research Station, Khandha",
+      "location": "Khandha, Gujarat, India"
+    },
+    {
+      "name": "Agricultural Research Station, Sansoli",
+      "location": "Sansoli, Gujarat, India"
+    },
+    {
+      "name": "Agricultural & Horticultural Research Station, Khambholaj",
+      "location": "Khambholaj, Gujarat, India"
+    },
+    {
+      "name": "Tribal Research cum Training Centre, Devgadhbaria",
+      "location": "Devgadhbaria, Gujarat, India"
+    },
+    {
+      "name": "Agricultural Research Station, Dharmaj",
+      "location": "Dharmaj, Gujarat, India"
+    }
+  ],
+  "sardar_smruti_kendra": {
+    "name": "Sardar Smruti Kendra",
+    "location": "Anand, Gujarat, India",
+    "established_year": 1975,
+    "type": "Extension Education Centre",
+    "description": "Sardar Smruti Kendra, Anand is an extension education centre of Anand Agricultural University established in memory of Sardar Vallabhbhai Patel. It works to empower rural communities through agricultural training, exhibitions, information services and farm literature.",
+    "motto": "To empower rural communities, particularly the underprivileged, through knowledge and improved agricultural practices.",
+    "major_activities": [
+      "Photographic gallery on the life of Sardar Vallabhbhai Patel and the history of the Arzi Hakoomat of Junagadh.",
+      "Permanent and mobile agricultural exhibitions based on latest AAU recommendations.",
+      "Training programmes for farmers, farm women and rural youth in agriculture, animal husbandry, home science and allied areas.",
+      "Advisory services and farm information through literature and other media.",
+      "Participation in agricultural fairs and exhibitions organized by AAU and other agencies."
+    ],
+    "contact": {
+      "contact_person": "Dr. Mukesh R. Patel",
+      "designation": "Assistant Extension Educationist",
+      "office_phone": "02692-263457",
+      "mobile": "09824421880",
+      "email": ""
+    },
+    "website": "https://aau.in/sardar-smruti-kendra-anand"
+  },
+  "anubhav_seeds": {
+    "brand_name": "Anubhav Seeds",
+    "owner": "Anand Agricultural University",
+    "description": "Anubhav Seeds is a brand name used by Anand Agricultural University for quality seeds produced, processed and marketed through its research and seed-production units to farmers in Gujarat and adjoining regions.",
+    "usage": "Used for marketing seeds of crop and vegetable varieties developed and multiplied at AAU research stations.",
+    "trademark": {
+      "status": "Registered",
+      "class": "31",
+      "description": "Seeds",
+      "application_date": "2007-10-08",
+      "valid_upto": "2027-10-08"
+    },
+    "related_centres": [
+      "Regional Research Station, Anand",
+      "Main Vegetable Research Station, Anand",
+      "Other crop-specific research stations of AAU involved in seed production"
+    ]
+  },
+  "comptroller": {
+    "name": "Shri R. H. Gondalia",
+    "designation": "Comptroller",
+    "contact": {
+      "office_phone": "+91-2692-263338",
+      "fax": "+91-2692-263162",
+      "mobile": "+91-9998009963",
+      "email": ""
+    }
+  },
+  "board_of_management": {
+    "name": "Board of Management",
+    "chairman": {
+      "designation": "Vice Chancellor, Anand Agricultural University",
+      "name": "Dr. K. B. Kathiria"
+    },
+    "description": "The Board of Management is the principal executive body of Anand Agricultural University responsible for governance, policy decisions, approval of budgets, creation of posts and major administrative matters.",
+    "composition_overview": [
+      "Vice Chancellor, AAU, Anand – Chairman.",
+      "Senior Government nominees from Government of Gujarat.",
+      "Deans of faculties and key university officers.",
+      "Representatives from ICAR/other agencies as per the AAU Act and Statutes."
+    ]
+  },
+  "research_council": {
+    "name": "Research Council",
+    "chairman": {
+      "name": "Dr. K. B. Kathiria",
+      "designation": "Vice Chancellor, AAU, Anand"
+    },
+    "secretary": {
+      "name": "Dr. M. K. Jhala",
+      "designation": "Director of Research & Dean, Post-Graduate Studies"
+    },
+    "role": "To plan, coordinate, monitor and review all research programmes of Anand Agricultural University across stations and disciplines, and to recommend research priorities to the Board of Management.",
+    "composition_overview": [
+      "Vice Chancellor – Chairman.",
+      "Director of Research & Dean PG Studies – Member Secretary.",
+      "Deans of all faculties.",
+      "Directors of Extension Education and other university directors as members.",
+      "Heads/Chief Scientists from major research stations and departments.",
+      "Representatives of ICAR/State Departments as per university statutes."
+    ]
+  },
+  "academic_council": {
+    "name": "Academic Council",
+    "chairman": {
+      "name": "Vice Chancellor, Anand Agricultural University",
+      "designation": "Chairman"
+    },
+    "secretary": {
+      "name": "Dr. M. K. Jhala",
+      "designation": "Member Secretary (in his capacity as Director of Research & Dean PG / designated academic officer)"
+    },
+    "role": "The Academic Council is the principal academic body of Anand Agricultural University responsible for prescribing curricula, academic regulations, evaluation systems, introduction or revision of academic programmes and academic standards.",
+    "composition_overview": [
+      "Vice Chancellor – Chairman.",
+      "Deans of all faculties.",
+      "Directors (Research, Extension, Student Welfare, etc.).",
+      "Principals of constituent colleges.",
+      "Heads of important departments and nominated teachers.",
+      "Controller/Registrar or designated officer acting as Secretary to the Academic Council."
+    ]
+  },
+  "agricultural_extension_education_council": {
+    "name": "Agricultural Extension Education Council",
+    "chairman": {
+      "name": "Vice Chancellor, Anand Agricultural University",
+      "designation": "Chairman"
+    },
+    "role": "The Agricultural Extension Education Council guides and coordinates the extension education and outreach activities of Anand Agricultural University, including Krishi Vigyan Kendras, Sardar Smruti Kendra, Extension Education Institute and other field units.",
+    "composition_overview": [
+      "Vice Chancellor – Chairman.",
+      "Director of Research and Dean PG – Member.",
+      "Director of Extension Education – Key member.",
+      "Deans of various faculties.",
+      "Heads of Extension Education / Communication departments.",
+      "Programme Coordinators of KVKs and representatives from important extension projects."
+    ]
+  },
+  "nahep_caast": {
+    "name": "NAHEP-CAAST: Centre for Agricultural Market Intelligence (CAMI)",
+    "funding_agencies": [
+      "Indian Council of Agricultural Research (ICAR)",
+      "World Bank"
+    ],
+    "host_institution": "Anand Agricultural University, Anand",
+    "objective_summary": "To establish a Centre for Agricultural Market Intelligence at AAU under NAHEP-CAAST for generating, analysing and disseminating market intelligence related to crops, livestock, dairy, poultry and fisheries, thereby supporting better decision-making by farmers, policy makers and agribusiness stakeholders.",
+    "key_objectives": [
+      "Design survey instruments and data-collection protocols for agricultural markets and value chains.",
+      "Collect and integrate data on crops, livestock, dairy, poultry and fisheries from multiple sources.",
+      "Develop analytical tools, models and decision-support systems for agricultural market intelligence.",
+      "Build capacity of students, faculty, extension personnel and other stakeholders in market analytics and agri-business intelligence.",
+      "Disseminate timely market information to farmers and value-chain actors through ICT and extension channels."
+    ],
+    "website": "https://nahep-caast.aau.in/",
+    "type": "NAHEP-CAAST project under ICAR-World Bank NAHEP"
+  },
+  "iqac": {
+    "name": "Internal Quality Assurance Cell (IQAC)",
+    "location": "University Bhavan, Anand Agricultural University, Anand",
+    "role": "IQAC is a statutory body at Anand Agricultural University that plans, coordinates and monitors quality assurance and quality enhancement measures in teaching, research, extension and administration, and facilitates NAAC-related processes and continuous improvement.",
+    "major_functions": [
+      "Develop quality benchmarks and parameters for various academic and administrative activities.",
+      "Facilitate the creation of a learner-centric environment and faculty development for adopting new knowledge and technologies.",
+      "Collect and analyse feedback from students, alumni, employers and other stakeholders on quality-related institutional processes.",
+      "Prepare and submit reports such as AQAR/SSR and coordinate NAAC, ICAR and other accreditation or assessment exercises.",
+      "Organize workshops, seminars and meetings on quality themes and best practices within the university."
+    ],
+    "website": "https://aau.in/college-menu/28547"
+  },
+  "programme_offered": {
+    "page_url": "https://aau.in/programme_offered_by_aau",
+    "description": "Official AAU page listing all programmes offered by Anand Agricultural University at Diploma, Undergraduate, Postgraduate and Doctoral levels across its colleges and polytechnics.",
+    "grouped_summary": {
+      "diploma": [
+        "Diploma in Agriculture",
+        "Diploma in Horticulture",
+        "Diploma in Agricultural Engineering",
+        "Diploma in Food Technology & Nutrition"
+      ],
+      "undergraduate": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture",
+        "B.Tech Agricultural Engineering",
+        "B.Tech Agricultural Information Technology",
+        "B.Tech Food Technology",
+        "B.Tech Dairy Technology",
+        "B.V.Sc. & A.H."
+      ],
+      "postgraduate": [
+        "M.Sc. Agriculture (various disciplines)",
+        "M.Sc. Horticulture",
+        "M.Tech Agricultural Engineering",
+        "M.Tech Agricultural Information Technology",
+        "M.Tech Food Processing Technology",
+        "MBA Agri-Business Management"
+      ],
+      "doctoral": [
+        "Ph.D. in Agriculture and allied disciplines",
+        "Ph.D. in Horticulture",
+        "Ph.D. in Agricultural Engineering",
+        "Ph.D. in Agricultural Information Technology",
+        "Ph.D. in Food Technology",
+        "Ph.D. in Veterinary / Animal Sciences",
+        "Ph.D. in Agribusiness Management"
+      ]
+    }
+  },
+  "icar": {
+    "name": "Indian Council of Agricultural Research",
+    "abbreviation": "ICAR",
+    "type": "Autonomous organisation under Department of Agricultural Research and Education (DARE), Government of India",
+    "description": "ICAR is the apex national body for coordinating, guiding and managing research and education in agriculture and allied sectors in India. It funds and accredits agricultural universities, sets academic standards, and runs national research institutes and Krishi Vigyan Kendras.",
+    "website": "https://icar.org.in",
+    "aau_status": "Anand Agricultural University is a State Agricultural University recognised within the ICAR system and follows ICAR norms for education, research and extension.",
+    "key_roles": [
+      "Coordinate and promote agricultural research, education and extension across India.",
+      "Support State Agricultural Universities through funding, guidelines and accreditation.",
+      "Develop and disseminate technologies that contributed to the Green Revolution and subsequent growth in agriculture.",
+      "Manage national agricultural research institutes, bureaus and Krishi Vigyan Kendra network.",
+      "Frame model acts and minimum standards for agricultural higher education."
+    ]
+  },
+  "gujarat_state_agricultural_universities": {
+    "description": "State Agricultural Universities established by Government of Gujarat under the Gujarat Agricultural Universities Act, 2004 for education, research and extension in agriculture and allied sciences.",
+    "universities": [
+      {
+        "name": "Anand Agricultural University",
+        "location": "Anand, Gujarat, India",
+        "abbreviation": "AAU"
+      },
+      {
+        "name": "Junagadh Agricultural University",
+        "location": "Junagadh, Gujarat, India",
+        "abbreviation": "JAU"
+      },
+      {
+        "name": "Navsari Agricultural University",
+        "location": "Navsari, Gujarat, India",
+        "abbreviation": "NAU"
+      },
+      {
+        "name": "Sardarkrushinagar Dantiwada Agricultural University",
+        "location": "Sardarkrushinagar, Dantiwada, Gujarat, India",
+        "abbreviation": "SDAU"
+      }
+    ],
+    "other_related_university": {
+      "name": "Kamdhenu University",
+      "location": "Gandhinagar, Gujarat, India",
+      "note": "A separate state university focusing on veterinary and animal sciences; not a constituent of AAU but part of Gujarat’s agricultural / veterinary education system."
+    }
+  },
+  "library": {
+    "name": "Central Library, Anand Agricultural University",
+    "also_known_as": "Dr. M. D. Patel Regional e-Library and Cybrary",
+    "location": "Main Campus, Anand Agricultural University, Anand, Gujarat, India",
+    "description": "The Central Library of AAU serves as a major information resource centre for students, researchers and faculty, providing print and electronic resources in agriculture and allied sciences. The cybrary section offers networked computers and access to online databases, e-books and e-journals.",
+    "major_facilities": [
+      "Text books and reference books collection.",
+      "Theses and dissertations repository.",
+      "Cybrary room with computer and internet facilities.",
+      "Reading room for students and staff.",
+      "Print periodicals and scientific journals.",
+      "Newspapers and popular magazines.",
+      "Access to e-resources and databases subscribed by the university and ICAR.",
+      "Regional e-library services including McGraw Hill and other e-book platforms."
+    ],
+    "services": [
+      "Lending of books and other reading materials.",
+      "Reference and information services.",
+      "Access to e-books and online journals.",
+      "Reading room and study spaces.",
+      "Library orientation and user guidance.",
+      "Inter-library loan and document delivery (where applicable)."
+    ],
+    "website": "https://aau.in/library"
+  }
+}
